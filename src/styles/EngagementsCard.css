@@ -1,0 +1,38 @@
+.engagement-card-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: var(--Blanc);
+  border-radius: 16px;
+  padding: 36px 40px 32px 40px;
+  max-width: 1100px;
+  margin: 40px auto;
+  box-shadow: 0 4px 24px 0 rgba(0,0,0,0.10);
+  box-sizing: border-box;
+}
+
+.engagement-card-container:hover{
+  background: linear-gradient(90deg, rgba(250, 119, 31, 0.2), rgba(37, 156, 63, 0.2) 50%, rgba(6, 146, 191, 0.2));
+  box-shadow: 0 8px 32px 0 rgba(0,0,0,0.18);
+}
+
+
+.engagement-card-left {
+  flex: 2;
+}
+
+.engagement-card-right {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  
+}
+
+.engagement-card-right img {
+  width: 100px;
+  max-width: 100%;
+  height: auto;
+  display: block;
+  margin: 0;
+}

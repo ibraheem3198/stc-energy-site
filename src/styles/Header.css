@@ -1,0 +1,166 @@
+html, body {
+  margin: 0;
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
+
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 84px; /* plus haut */
+  padding: 0 24px;
+  background: #fff;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  box-sizing: border-box;
+}
+
+.header-logo-link {
+  display: flex;
+  align-items: center;
+  height: 100%;
+}
+
+.headerItem {
+  height: 60px; /* logo plus grand */
+  width: auto;
+  object-fit: contain;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+}
+
+.nav a {
+  color: var(--Black-bold);
+  text-decoration: none;
+  font-weight: 450;
+  font-size: 1rem;
+  padding: 6px 0;
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.2s, color 0.2s;
+}
+
+.nav a:hover,
+.nav a:focus {
+  border-bottom: 2px solid var(--Orange-100);
+  color: var(--Orange-100);
+}
+
+/* Ajoute ceci après .nav a et .nav a:hover */
+.nav a.btn-contact,
+.nav .btn-contact {
+  background-color: var(--Orange-100) !important; 
+  color: white !important;
+  padding: 12px 24px !important;
+  border-radius: var(--br-xs) !important;
+  text-decoration: none !important; 
+  font-size: 16px !important;
+  font-weight: 600 !important;
+  transition: background 0.2s, transform 0.2s !important;
+}
+
+.nav a.btn-contact:hover,
+.nav .btn-contact:hover {
+  opacity: 80% !important;
+  transform: translateY(-2px) scale(1.04) !important;
+}
+
+.burger {
+  display: none;
+  flex-direction: column;
+  gap: 5px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 8px;
+  z-index: 1100;
+}
+
+.burger span {
+  display: block;
+  width: 32px;
+  height: 4px;
+  background: #222;
+  border-radius: 2px;
+  transition: 0.3s;
+}
+
+.burger-open span:nth-child(1) {
+  transform: translateY(10px) rotate(45deg);
+}
+.burger-open span:nth-child(2) {
+  opacity: 0;
+}
+.burger-open span:nth-child(3) {
+  transform: translateY(-10px) rotate(-45deg);
+}
+
+/* ----------- Responsive ----------- */
+@media (max-width: 900px) {
+  /* overlay plein écran, centré au pixel */
+  .nav {
+    position: fixed;
+    inset: 0;                       /* top/right/bottom/left: 0 */
+    width: 100%;                    /* PAS 100vw */
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;        /* centrage vertical */
+    align-items: center;            /* centrage horizontal */
+    gap: 28px;
+    padding: 0 16px;                /* gouttières symétriques */
+    background: #fff;
+    transform: translateX(100%);
+    opacity: 0;
+    pointer-events: none;
+    transition: transform .3s ease, opacity .3s ease;
+    text-align: center;
+    z-index: 1050;
+  }
+  .nav.nav-open {
+    transform: translateX(0);
+    opacity: 1;
+    pointer-events: auto;
+  }
+
+  /* ÉCRASE durement les anciennes règles (width:100vw, gros padding, etc.) */
+  .nav a {
+    width: auto !important;
+    padding: 0 !important;
+    border: 0 !important;
+    font-size: 1.2rem;
+    line-height: 1.3;
+    color: #1b2b41;
+  }
+  .nav a::after { content: none; }
+
+  /* CTA centré avec largeur fluide */
+  .nav .btn-contact,
+  .nav a.btn-contact {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    margin: 8px auto 0;
+    width: clamp(220px, 80vw, 420px);  /* toujours visible & centré */
+    padding: 14px 20px !important;
+    font-size: 1.1rem !important;
+    border-radius: 10px !important;
+  }
+
+  /* garder l’icône burger au-dessus de l’overlay */
+  .burger {
+    display: flex;
+    position: relative;
+    z-index: 1100;
+  }
+
+}

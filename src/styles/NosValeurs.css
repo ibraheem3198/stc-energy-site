@@ -1,0 +1,79 @@
+.valeurs-section {
+  background: var(--Blanc);
+  border-radius: 16px;
+  padding: 36px 40px 32px 40px;
+  max-width: 1200px;
+  margin: 60px auto;
+  box-shadow: 0 4px 24px 0 rgba(0,0,0,0.10);
+  box-sizing: border-box;
+}
+
+.valeurs-title {
+  text-align: center;
+}
+
+.valeurs-title h2{
+  font-size: 24px;
+  font-weight: 550;
+  margin-top: 0;
+  margin-bottom: 20px;
+  color: var(--Black-Bold);
+  border-bottom: 1.5px solid var(--Black-Bold); 
+  padding-bottom: 2px;
+  display: inline-block;
+}
+
+
+.valeurs-subtitle {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 60px;
+  text-align: center;
+}
+
+
+.valeurs-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 48px 64px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.valeur-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 28px;
+}
+
+.valeur-icon {
+  min-width: 72px;
+  min-height: 72px;
+  width: 72px;
+  height: 72px;
+  background: var(--Orange-100);
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.valeur-icon img {
+  width: 40px;
+  height: 40px;
+  object-fit: contain;
+}
+
+.valeur-card h3 {
+  margin: 0 0 8px 0;
+  font-size: var(--font-size-md);
+  font-weight: 700;
+  color: var(--Black-Bold);
+}
+
+.valeur-card p {
+  margin: 0;
+  color: var(--Black-Bold);
+  font-size: 18px;
+  line-height: 1.6;
+}

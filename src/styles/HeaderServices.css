@@ -1,0 +1,106 @@
+.services-header {
+  margin-top: 150px; 
+}
+
+.services-header-title {
+  text-align: center;
+}
+
+.services-header-title h1 {
+  font-size: 32px;
+  font-weight: 600;
+  margin-bottom: 40px;
+  color: var(--Black-Bold); 
+}
+
+.services-subtitle {
+  text-align: center;
+}
+
+.services-subtitle h4 {
+  font-size: 24px;
+  font-weight: 550;
+  margin-top: 64px;
+  margin-bottom: 32px;
+  color: var(--Black-Bold);
+  border-bottom: 1.5px solid var(--Black-Bold); 
+  padding-bottom: 2px;
+  display: inline-block;
+}
+
+
+.services-header-desc {
+  text-align: center;
+  font-size: 18px;
+  line-height: 150%;
+  margin-bottom: 48px;
+  color: var(--Black-Bold);
+  max-width: 900px;
+  margin: auto;
+}
+
+.services-header-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+}
+
+.services-hexagon-block {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 400px; 
+  height: 360px; 
+  border-radius: 15px;
+  text-align: center;
+  margin-top: 50px;
+}
+
+.hexagon {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  clip-path: polygon(25% 0%, 75% 0%, 100% 50%, 75% 100%, 25% 100%, 0% 50%);
+  background: #fff;
+  z-index: 5;
+  border-radius: 15px;
+}
+
+.hexagon-contour {
+  position: absolute;
+  top: 0;
+  left: 22px;
+  width: 100%;    
+  height: 105%;
+  z-index: 3;    
+  pointer-events: none;
+}
+
+.hexagon img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 15px;
+}
+
+.hexagon-decor {
+  position: absolute;
+  width: 80px;   
+  height: 80px;  
+  z-index: 2;
+  pointer-events: none;
+}
+
+
+.hexagon-top-left {
+  top: -50px;    
+  left: 40px;
+  z-index: 1;
+}
+
+.hexagon-bottom-right {
+  bottom: -10px; 
+  right: -7px;
+}

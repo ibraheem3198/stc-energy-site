@@ -1,0 +1,42 @@
+.notre-mission-section {
+background: linear-gradient(90deg, rgba(250, 119, 31, 0.2), rgba(37, 156, 63, 0.2) 50%, rgba(6, 146, 191, 0.2));
+font-family: 'Manrope', sans-serif;
+color: var(--Black-Bold);
+padding-top: 0;
+padding: 40px 40px 60px 40px;
+margin-top: 40px;
+box-sizing: border-box;
+}
+
+.notre-mission-title {
+  text-align: center;
+}
+
+.notre-mission-title h2{
+  font-size: 24px;
+  font-weight: 550;
+  margin-top: 0;
+  margin-bottom: 20px;
+  color: var(--Black-Bold);
+  border-bottom: 1.5px solid var(--Black-Bold); 
+  padding-bottom: 2px;
+  display: inline-block;
+}
+
+
+.notre-mission-subtitle {
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 32px;
+  text-align: center;
+}
+
+.notre-mission-text {
+  max-width: 1200px;
+  margin: 0 auto;
+  font-size: 1.18rem;
+  line-height: 1.7;
+  text-align: left;
+  color: #222;
+  background: transparent;
+}
